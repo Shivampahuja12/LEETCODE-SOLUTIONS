@@ -13,11 +13,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0110-balanced-binary-tree) |
+| [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -40,4 +42,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+## Array
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
