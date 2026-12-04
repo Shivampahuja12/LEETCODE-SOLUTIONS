@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0110-balanced-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0110-balanced-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Quickselect
 |  |
 | ------- |
@@ -105,4 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
+## Design
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
