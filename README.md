@@ -30,10 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
