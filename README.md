@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -117,4 +118,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
