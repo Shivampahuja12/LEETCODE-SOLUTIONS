@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
+| [1109-corporate-flight-bookings](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
 ## Union-Find
 |  |
 | ------- |
@@ -134,4 +135,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
+| [1109-corporate-flight-bookings](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
 <!---LeetCode Topics End-->
