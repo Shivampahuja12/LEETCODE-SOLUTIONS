@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [1109-corporate-flight-bookings](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Union-Find
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -154,4 +156,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
