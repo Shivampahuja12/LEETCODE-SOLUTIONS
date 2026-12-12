@@ -1,7 +1,7 @@
 class Solution {
     public String frequencySort(String s) {
         int n = s.length();
-        Map<Character, Integer> map = new TreeMap<>();
+        Map<Character, Integer> map = new HashMap<>();
         for (int i = 0; i < n; i++) {
             char ch = s.charAt(i);
             map.put(ch, map.getOrDefault(ch, 0) + 1);
