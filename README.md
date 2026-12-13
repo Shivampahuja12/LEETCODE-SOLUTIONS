@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+| [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
