@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
 | [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1020-number-of-enclaves) |
 | [1109-corporate-flight-bookings](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -81,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
+| [1020-number-of-enclaves](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
 | ------- |
@@ -88,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1020-number-of-enclaves) |
 ## Binary Search Tree
 |  |
 | ------- |
