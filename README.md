@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1020-number-of-enclaves) |
 | [1109-corporate-flight-bookings](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
+| [2104-sum-of-subarray-ranges](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Union-Find
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -194,4 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
