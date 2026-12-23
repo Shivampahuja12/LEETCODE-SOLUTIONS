@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0045-jump-game-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 ## Manacher
 |  |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0045-jump-game-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
