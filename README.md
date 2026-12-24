@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -231,4 +232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0039-combination-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
