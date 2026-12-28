@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0039-combination-sum) |
+| [0041-first-missing-positive](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
