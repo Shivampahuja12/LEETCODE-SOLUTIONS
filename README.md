@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
+| [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
@@ -248,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0319-bulb-switcher) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
