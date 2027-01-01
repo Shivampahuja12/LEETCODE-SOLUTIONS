@@ -8,7 +8,6 @@ public class Solution extends VersionControl {
         int ans = -1;
         while (lo <= hi) {
             int mid = lo + (hi - lo) / 2;
-            System.out.println(mid);
             if (!isBadVersion(mid)) {
                 lo = mid + 1;
             } else {
