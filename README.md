@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Lifting
@@ -261,4 +262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
