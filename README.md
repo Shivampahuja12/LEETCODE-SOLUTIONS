@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0045-jump-game-ii) |
