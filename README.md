@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0049-group-anagrams) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shivampahuja12/LEETCODE-SOLUTIONS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
